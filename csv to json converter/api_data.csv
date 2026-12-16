@@ -1,0 +1,6 @@
+id,name,email,location,is_active
+103,Aarav,aarav@example.com,Bengaluru,true
+104,Neha,neha@example.com,Chennai,true
+105,Kabir,kabir@example.com,Hyderabad,false
+106,Meera,meera@example.com,Pune,true
+107,Rohan,rohan@example.com,Kolkata,false
